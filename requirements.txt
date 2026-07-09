@@ -1,0 +1,8 @@
+streamlit==1.40.0
+streamlit-drawable-canvas==0.9.3
+ultralytics
+opencv-python
+pillow
+numpy
+pandas
+imageio-ffmpeg

@@ -362,18 +362,8 @@ Some possible next steps:
 
 ---
 
-## License
-
-This project is provided for educational purposes.
-
-You can add a license such as:
-
-```text
-MIT License
-```
-
----
+## Author
 
 ## Author
 
-Computer vision portfolio prototype.
+Created by [pierre-b-ai](https://github.com/pierre-b-ai) as a computer vision portfolio project.

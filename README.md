@@ -20,6 +20,7 @@ This project was built as a portfolio demo to explore how object detection can b
 
 ### Demo video
 
+![Video demo](assets/screenshots/video_demo.png)
 [Watch demo video](assets/demo_videos/yolo_safety_monitor_demo.mp4)
 
 ---
@@ -179,7 +180,7 @@ instead of raw tracker IDs like `P129`.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/yolo-safety-monitor.git
+git clone https://github.com/pierre-b-ai/yolo-safety-monitor.git
 cd yolo-safety-monitor
 ```
 

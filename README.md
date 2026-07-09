@@ -21,7 +21,7 @@ This project was built as a portfolio demo to explore how object detection can b
 ### Demo video
 
 ![Video demo](assets/screenshots/video_demo.png)
-[Watch demo video](assets/demo_videos/yolo_safety_monitor_demo.mp4)
+[Download 3Mo demo video](assets/demo_videos/yolo_safety_monitor_demo.mp4)
 
 ---
 
@@ -361,8 +361,6 @@ Some possible next steps:
 - imageio-ffmpeg
 
 ---
-
-## Author
 
 ## Author
 
